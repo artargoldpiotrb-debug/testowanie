@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/piotrbujnowski/desktop/gold_pricer/main.py", line 25, in <module>
+    from excel_generator import generate_excel
+  File "/Users/piotrbujnowski/desktop/gold_pricer/excel_generator.py", line 12, in <module>
+    from openpyxl.styles.numbers import FORMAT_NUMBER_COMMA_SEP1
+ImportError: cannot import name 'FORMAT_NUMBER_COMMA_SEP1' from 'openpyxl.styles.numbers' (/Users/piotrbujnowski/Desktop/gold_pricer/.venv/lib/python3.14/site-packages/openpyxl/styles/numbers.py)
+Traceback (most recent call last):
+  File "/Users/piotrbujnowski/desktop/gold_pricer/main.py", line 25, in <module>
+    from excel_generator import generate_excel
+  File "/Users/piotrbujnowski/desktop/gold_pricer/excel_generator.py", line 12, in <module>
+    from openpyxl.styles.numbers import FORMAT_NUMBER_COMMA_SEP1
+ImportError: cannot import name 'FORMAT_NUMBER_COMMA_SEP1' from 'openpyxl.styles.numbers' (/Users/piotrbujnowski/Desktop/gold_pricer/.venv/lib/python3.14/site-packages/openpyxl/styles/numbers.py)
